@@ -20,17 +20,44 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+# 🌐 Olim Sattarov – Portfolio Website
 
-To learn more about Next.js, take a look at the following resources:
+This is my personal **portfolio website** built with [Next.js](https://nextjs.org/) and [Tailwind CSS](https://tailwindcss.com/).  
+It showcases my projects, skills, and experience as a software developer.  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Live Demo 👉 [https://your-portfolio-link.vercel.app](https://your-portfolio-link.vercel.app)  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ✨ Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- ⚡ Built with Next.js 14 (App Router)
+- 🎨 Styled using Tailwind CSS
+- 📱 Fully responsive (mobile-first design)
+- 🧩 Reusable components (Navbar, Footer, ProjectCard, etc.)
+- 🌙 Dark mode support
+- 🚀 Deployed on Vercel
+
+---
+
+## 📂 Project Structure
+
+olim-portfolio/
+│── src/
+│ ├── app/ # Next.js pages (App Router)
+│ │ ├── page.tsx # Homepage
+│ │ ├── about/ # About page
+│ │ ├── projects/ # Projects page
+│ │ └── contact/ # Contact page
+│ │
+│ ├── components/ # Reusable UI components
+│ ├── styles/ # Global & custom styles
+│ ├── lib/ # Utility functions
+│ ├── data/ # Static data (projects, skills, etc.)
+│ └── assets/ # Images, icons, fonts
+│
+├── package.json
+├── tsconfig.json
+└── README.md
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
